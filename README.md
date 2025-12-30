@@ -1,9 +1,9 @@
-﻿# scLHGCL: Single-cell RNA-seq Imputation with Learnable Hypergraph-Guided Contrastive Learning
+﻿# Stochastic Hypergraph Co-contrastive Learning for Single-Cell RNA-seq Data Imputation
 
-This repository implements a simple pipeline for **imputing missing values in single-cell RNA-seq (scRNA-seq) data** using a **learnable  hypergraph** constructed via a Gumbel-Softmax mechanism.
+This repository implements the SH-CoCL framework, which performs uncertainty-aware imputation for single-cell RNA-seq (scRNA-seq) data by learning stochastic hypergraph structures and optimizing cell representations through co-contrastive learning.
 
 <p align="center">
-  <img src="scLHGCL.jpg"/>
+  <img src="SH-CoCL.jpg"/>
 </p>
 
 [
